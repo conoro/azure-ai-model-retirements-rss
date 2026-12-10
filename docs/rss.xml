@@ -5,8 +5,113 @@
     <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule</link>
     <description>RSS feed of changes (new rows or field updates) detected in the 'Current models' tables.</description>
     <language>en-us</language>
-    <pubDate>Wed, 09 Dec 2026 19:45:42 +0000</pubDate>
-<item>
+    <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-03-20: Replacement model: '' → 'gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-03-20|Replacement model:=&gt;gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-12-15: Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-12-15|Replacement model:=&gt;gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-03-20: Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-03-20|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-12-15: Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-12-15|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe 2025-03-20: Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe|2025-03-20|Replacement model:=&gt;gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe-diarize 2025-10-15: Replacement model: '' → 'Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe-diarize|2025-10-15|Replacement model:=&gt;Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-audio 2025-08-28: Replacement model: '' → 'gpt-audio-1.5'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-audio|2025-08-28|Replacement model:=&gt;gpt-audio-1.5</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-audio-1.5'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-10-06: Replacement model: '' → 'gpt-audio-1.5'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-10-06|Replacement model:=&gt;gpt-audio-1.5</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-audio-1.5'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-12-15: Replacement model: '' → 'gpt-audio-1.5'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-12-15|Replacement model:=&gt;gpt-audio-1.5</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-audio-1.5'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-live-1 2026-09-10: Replacement model: '' → 'gpt-live-1.1'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-live-1|2026-09-10|Replacement model:=&gt;gpt-live-1.1</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-live-1.1'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-realtime 2025-08-28: Replacement model: '' → 'gpt-realtime-2.1'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-realtime|2025-08-28|Replacement model:=&gt;gpt-realtime-2.1</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-realtime-2.1'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-realtime-1.5 2026-02-23: Replacement model: '' → 'gpt-realtime-2.1'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-1.5|2026-02-23|Replacement model:=&gt;gpt-realtime-2.1</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-realtime-2.1'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Replacement model: '' → 'gpt-realtime-2.1-mini'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|Replacement model:=&gt;gpt-realtime-2.1-mini</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-realtime-2.1-mini'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Replacement model: '' → 'gpt-realtime-2.1-mini'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|Replacement model:=&gt;gpt-realtime-2.1-mini</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Replacement model: '' → 'gpt-realtime-2.1-mini'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] tts 001: Retirement date: '2026-12-15' → '2027-01-20', Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|tts|001|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8;Retirement date:2026-12-15=&gt;2027-01-20</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Retirement date: '2026-12-15' → '2027-01-20'
+Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] tts-hd 001: Retirement date: '2026-12-15' → '2027-01-20', Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|tts-hd|001|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8;Retirement date:2026-12-15=&gt;2027-01-20</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Retirement date: '2026-12-15' → '2027-01-20'
+Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
+    </item>    <item>
+      <title>Updated fields for [Azure OpenAI] whisper 001: Retirement date: '2026-12-15' → '2027-02-26', Replacement model: '' → 'Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech 5'</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <guid isPermaLink="false">Azure OpenAI|whisper|001|Replacement model:=&gt;Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech 5;Retirement date:2026-12-15=&gt;2027-02-26</guid>
+      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+      <description>Retirement date: '2026-12-15' → '2027-02-26'
+Replacement model: '' → 'Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech 5'</description>
+    </item><item>
       <title>Updated fields for [Azure OpenAI] codex-mini 2025-05-16: Retirement date: '2026-11-15' → '2026-11-17'</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
       <guid isPermaLink="false">Azure OpenAI|codex-mini|2025-05-16|Retirement date:2026-11-15=&gt;2026-11-17</guid>
