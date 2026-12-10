@@ -68,7 +68,7 @@
     "Version": "2025-03-20",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-01-20",
-    "Replacement model": "",
+    "Replacement model": "gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-mini-transcribe||2025-12-15": {
@@ -76,7 +76,7 @@
     "Version": "2025-12-15",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-06-15",
-    "Replacement model": "",
+    "Replacement model": "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-mini-tts||2025-03-20": {
@@ -84,7 +84,7 @@
     "Version": "2025-03-20",
     "Lifecycle status": "Preview",
     "Retirement date": "2027-01-20",
-    "Replacement model": "",
+    "Replacement model": "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-mini-tts||2025-12-15": {
@@ -92,7 +92,7 @@
     "Version": "2025-12-15",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-06-15",
-    "Replacement model": "",
+    "Replacement model": "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-transcribe||2025-03-20": {
@@ -100,7 +100,7 @@
     "Version": "2025-03-20",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-02-26",
-    "Replacement model": "",
+    "Replacement model": "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-transcribe-diarize||2025-10-15": {
@@ -108,7 +108,7 @@
     "Version": "2025-10-15",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-04-15",
-    "Replacement model": "",
+    "Replacement model": "Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-5||2025-08-07": {
@@ -316,7 +316,7 @@
     "Version": "2025-08-28",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-03-02",
-    "Replacement model": "",
+    "Replacement model": "gpt-audio-1.5",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-audio-1.5||2026-02-23": {
@@ -332,7 +332,7 @@
     "Version": "2025-10-06",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-04-06",
-    "Replacement model": "",
+    "Replacement model": "gpt-audio-1.5",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-audio-mini||2025-12-15": {
@@ -340,7 +340,7 @@
     "Version": "2025-12-15",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-06-15",
-    "Replacement model": "",
+    "Replacement model": "gpt-audio-1.5",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-chat-latest||2026-05-05": {
@@ -436,7 +436,7 @@
     "Version": "2026-09-10",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-09-10",
-    "Replacement model": "",
+    "Replacement model": "gpt-live-1.1",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-live-transcribe||2026-07-28": {
@@ -452,7 +452,7 @@
     "Version": "2025-08-28",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-03-02",
-    "Replacement model": "",
+    "Replacement model": "gpt-realtime-2.1",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-realtime-1.5||2026-02-23": {
@@ -460,7 +460,7 @@
     "Version": "2026-02-23",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-08-24",
-    "Replacement model": "",
+    "Replacement model": "gpt-realtime-2.1",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-realtime-2||2026-05-06": {
@@ -492,7 +492,7 @@
     "Version": "2025-10-06",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-04-06",
-    "Replacement model": "",
+    "Replacement model": "gpt-realtime-2.1-mini",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-realtime-mini||2025-12-15": {
@@ -500,7 +500,7 @@
     "Version": "2025-12-15",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-06-15",
-    "Replacement model": "",
+    "Replacement model": "gpt-realtime-2.1-mini",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-realtime-translate||2026-05-06": {
@@ -619,24 +619,24 @@
     "Model": "tts",
     "Version": "001",
     "Lifecycle status": "Preview",
-    "Retirement date": "2026-12-15",
-    "Replacement model": "",
+    "Retirement date": "2027-01-20",
+    "Replacement model": "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||tts-hd||001": {
     "Model": "tts-hd",
     "Version": "001",
     "Lifecycle status": "Generally Available",
-    "Retirement date": "2026-12-15",
-    "Replacement model": "",
+    "Retirement date": "2027-01-20",
+    "Replacement model": "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||whisper||001": {
     "Model": "whisper",
     "Version": "001",
     "Lifecycle status": "Generally Available",
-    "Retirement date": "2026-12-15",
-    "Replacement model": "",
+    "Retirement date": "2027-02-26",
+    "Replacement model": "Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech 5",
     "Type": "Azure OpenAI"
   }
 }
