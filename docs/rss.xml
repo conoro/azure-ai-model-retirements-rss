@@ -5,7 +5,7 @@
     <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule</link>
     <description>Model additions, removals and retirement date changes.</description>
     <language>en-us</language>
-    <pubDate>Fri, 11 Dec 2026 05:34:12 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 22:42:16 +0000</pubDate>
     <item>
       <title>Retirement date · tts (001) · 2026-12-15 → 2027-01-20</title>
       <guid isPermaLink="false">Azure OpenAI|tts|001|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8;Retirement date:2026-12-15=&gt;2027-01-20</guid>
