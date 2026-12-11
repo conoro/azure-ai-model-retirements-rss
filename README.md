@@ -7,7 +7,7 @@
 - Extracts the **Azure OpenAI** section table (under "Foundry Models sold directly by Azure").
 - Produces a CSV with a **Type** column (always `Azure OpenAI`).
 - Persists a local JSON snapshot for change detection between runs.
-- Writes an RSS feed with items for **new rows** or **field changes** (e.g., Retirement date changes).
+- Publishes one plain-text RSS headline per model version added, removed, or given a different retirement date.
 
 THIS IS THE RSS FEED URL you want if you just want the info: `https://conoro.github.io/azure-ai-model-retirements-rss/rss.xml`
 
@@ -38,10 +38,9 @@ python scrape_ms_retirements.py
 
 ## Notes
 
-- First run creates a baseline snapshot and a single RSS item noting the baseline.
-- Subsequent runs include items for NEW rows and for any field updates among:
-  Lifecycle status, Retirement date, Replacement model.
-- Item links point at the `#azure-openai` anchor on the schedule page.
+- The first run records a baseline silently. Each later run compares the schedule with that snapshot.
+- Example headline: `Retirement date · whisper (001) · 2026-12-15 → 2027-02-26`. Additions and removals read `Added · whisper (001)` and `Removed · whisper (001)`.
+- RSS items have no links or repeated descriptions. The CSV and snapshot still include lifecycle status and replacement recommendations.
 
 ## GitHub Actions
 

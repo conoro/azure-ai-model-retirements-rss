@@ -16,7 +16,7 @@ The workflow copies `output/rss.xml` → `docs/rss.xml` after each scrape. Don't
 Implications:
 - Pull before any local work — bot commits land frequently.
 - Running the scraper locally dirties `output/` and `data/snapshot.json`. Don't commit those by hand unless you intend to.
-- `data/snapshot.json` is **state**, not config. Resetting it forces the next run to emit a baseline RSS item and treat every row as new.
+- `data/snapshot.json` is **state**, not config. Resetting it forces the next run to establish a new baseline silently, skipping alerts for changes since the last snapshot.
 
 ## Source page is fragile — Microsoft restructures it without warning
 

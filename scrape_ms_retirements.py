@@ -1,16 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Scrape Microsoft's Azure OpenAI model retirement schedule page and:
-  1) Extract the Azure OpenAI section table from the Model retirement schedule page
-  2) Save a clean CSV with a "Type" column (always "Azure OpenAI")
-  3) Compare against a local snapshot (JSON) to detect:
-        - New rows
-        - Changes to any fields (esp. Retirement date)
-  4) Generate an RSS feed with entries for differences detected during this run
-
-First run: creates a baseline snapshot; RSS will include a single "Baseline created" item.
-Subsequent runs: RSS includes entries for new/changed rows only.
+Track additions, removals and retirement date changes on the Azure OpenAI schedule.
+Save the full table as CSV and snapshot JSON. Publish one RSS title per change.
 
 Usage:
   python scrape_ms_retirements.py
@@ -19,9 +11,11 @@ Usage:
 import argparse
 import csv
 import datetime as dt
+import hashlib
 import json
 import os
 import re
+import xml.etree.ElementTree as ET
 from typing import List, Dict, Tuple
 
 import requests
@@ -31,7 +25,6 @@ from bs4 import BeautifulSoup
 # page (model-retirements) onto a dedicated schedule page, organised by provider
 # instead of by modality. We scrape the "Azure OpenAI" section only.
 MS_URL_BASE = "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-AZURE_OPENAI_LINK = f"{MS_URL_BASE}#azure-openai"
 TYPE_LABEL = "Azure OpenAI"
 
 # Old snapshot keys used modality-based Type values. Migrate them on load so
@@ -144,10 +137,16 @@ def parse_azure_openai_schedule(html: str) -> List[Dict[str, str]]:
             "Could not locate '#azure-openai' section on the schedule page. "
             "The page structure may have changed again."
         )
-    table = h3.find_next("table")
-    if not table:
+    table = h3.find_next(["table", "h1", "h2", "h3"])
+    if table is None or table.name != "table":
         raise RuntimeError("Found 'Azure OpenAI' heading but no table follows it.")
-    return parse_table(table, type_label=TYPE_LABEL)
+    rows = parse_table(table, type_label=TYPE_LABEL)
+    if not rows or any(
+        not row.get("Model") or "Version" not in row or "Retirement date" not in row
+        for row in rows
+    ):
+        raise RuntimeError("Azure OpenAI schedule is empty or missing model, version or retirement date data.")
+    return rows
 
 
 def key_for_row(row: Dict[str, str]) -> Tuple[str, str, str]:
@@ -158,9 +157,8 @@ def key_for_row(row: Dict[str, str]) -> Tuple[str, str, str]:
         row.get("Version", ""),
     )
 
-# Fields we track for change detection. Kept in one place so dedup and compare
-# stay in sync.
-DIFF_FIELDS = ["Lifecycle status", "Retirement date", "Replacement model"]
+# Preserve all deployment-specific values in the CSV and snapshot.
+MERGE_FIELDS = ["Lifecycle status", "Retirement date", "Replacement model"]
 
 def merge_duplicate_rows(rows: List[Dict[str, str]]) -> List[Dict[str, str]]:
     """Collapse rows that share (Type, Model, Version) into one row.
@@ -196,7 +194,7 @@ def merge_duplicate_rows(rows: List[Dict[str, str]]) -> List[Dict[str, str]]:
             continue
         collapsed += len(group) - 1
         base = dict(group[0])
-        for field in DIFF_FIELDS:
+        for field in MERGE_FIELDS:
             seen: List[str] = []
             for r in group:
                 v = r.get(field, "")
@@ -234,41 +232,41 @@ def save_snapshot(snapshot: Dict[Tuple[str, str, str], Dict[str, str]], path: st
     with open(path, "w", encoding="utf-8") as f:
         json.dump(serial, f, indent=2, ensure_ascii=False)
 
+def model_label(key):
+    _, model, version = key
+    return f"{model} ({version})" if version else model
+
+
+def display_date(value):
+    # The source appends numeric footnote references to ISO dates. Compare
+    # every deployment date while ignoring changes to those references.
+    dates = {
+        re.sub(r"^(\d{4}-\d{2}-\d{2})(?: \d+)+$", r"\1", part)
+        for part in value.split(" / ") if part not in {"", "-", "–", "—"}
+    }
+    return " / ".join(sorted(dates)) or "unspecified"
+
+
+def date_change_title(key, before, after):
+    before, after = display_date(before), display_date(after)
+    if before != after:
+        return f"Retirement date · {model_label(key)} · {before} → {after}"
+
+
 def compare_snapshots(old: Dict[Tuple[str, str, str], Dict[str, str]], new_rows: List[Dict[str, str]]):
     changes = []
-    new_snapshot = {}
-
-    for row in new_rows:
-        k = key_for_row(row)
-        new_snapshot[k] = row
-        if k not in old:
-            changes.append({
-                "type": "new",
-                "key": k,
-                "old": None,
-                "new": row,
-                "message": f"New model listed in Current models: [{k[0]}] {k[1]} {k[2]}",
-            })
+    new_snapshot = {key_for_row(row): row for row in new_rows}
+    for key, row in new_snapshot.items():
+        if key in old:
+            title = date_change_title(key, old[key].get("Retirement date", ""), row.get("Retirement date", ""))
         else:
-            # Detect any field changes
-            old_row = old[k]
-            diffs = {}
-            # "Deprecation date" was dropped from the schedule page; ignore it
-            # so existing snapshot values don't show as "blanked out".
-            for field in DIFF_FIELDS:
-                if old_row.get(field, "") != row.get(field, ""):
-                    diffs[field] = (old_row.get(field, ""), row.get(field, ""))
-            if diffs:
-                changes.append({
-                    "type": "update",
-                    "key": k,
-                    "old": old_row,
-                    "new": row,
-                    "diffs": diffs,
-                    "message": f"Updated fields for [{k[0]}] {k[1]} {k[2]}: " +
-                               ", ".join(f"{f}: '{a}' → '{b}'" for f, (a, b) in diffs.items())
-                })
+            title = f"Added · {model_label(key)}"
+        if title:
+            changes.append((key, title))
+    for key in sorted(old.keys() - new_snapshot.keys()):
+        changes.append((key, f"Removed · {model_label(key)}"))
     return changes, new_snapshot
+
 
 def write_csv(rows: List[Dict[str, str]], out_csv: str) -> None:
     # Ensure consistent column order
@@ -279,94 +277,65 @@ def write_csv(rows: List[Dict[str, str]], out_csv: str) -> None:
         for r in rows:
             w.writerow({k: r.get(k, "") for k in fields})
 
-_ITEM_RE = re.compile(r"<item>.*?</item>", re.DOTALL)
-
-def read_existing_rss_items(rss_path: str) -> List[str]:
-    """Extract existing <item> elements from RSS file to preserve them across runs.
-
-    Uses a regex rather than an XML parser because:
-      - We control the writer's format, so <item> blocks never nest and never
-        contain a literal "</item>" in CDATA or attributes.
-      - The previous BeautifulSoup(..., "xml") implementation silently failed
-        when lxml wasn't installed, wiping the feed on every no-change run.
-    """
+def read_existing_rss_items(rss_path):
     if not os.path.exists(rss_path):
         return []
-    with open(rss_path, "r", encoding="utf-8") as f:
-        content = f.read()
-    return _ITEM_RE.findall(content)
+    items = []
+    for item in ET.parse(rss_path).findall("./channel/item"):
+        # Older feeds used a description for field diffs. Convert that
+        # history in place, keeping GUIDs and publication dates for readers.
+        description = item.find("description")
+        if description is not None:
+            key = item.findtext("guid").split("|", 3)[:3]
+            if item.findtext("title").startswith("New model listed"):
+                title = f"Added · {model_label(key)}"
+            else:
+                diff = re.search(r"^Retirement date: '(.*?)' → '(.*?)'$", description.text or "", re.MULTILINE)
+                title = date_change_title(key, *diff.groups()) if diff else None
+            if not title:
+                continue
+            item.find("title").text = title
+            item.remove(description)
+        link = item.find("link")
+        if link is not None:
+            item.remove(link)
+        items.append(item)
+    return items
+
 
 def write_rss(changes, out_rss: str) -> None:
-    # Simple RSS 2.0
-    now = dt.datetime.now(dt.timezone.utc)
-    pubdate = now.strftime("%a, %d %b %Y %H:%M:%S +0000")
-    channel_title = "Azure OpenAI Current Models – Changes"
-    channel_link = MS_URL_BASE
-    channel_desc = "RSS feed of changes (new rows or field updates) detected in the 'Current models' tables."
+    pubdate = dt.datetime.now(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    rss = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = "Azure OpenAI model changes"
+    ET.SubElement(channel, "link").text = MS_URL_BASE
+    ET.SubElement(channel, "description").text = "Model additions, removals and retirement date changes."
+    ET.SubElement(channel, "language").text = "en-us"
+    ET.SubElement(channel, "pubDate").text = pubdate
 
-    items_xml = []
-    
-    if not changes:
-        # No changes this run - preserve existing items, don't add new ones
-        existing_items = read_existing_rss_items(out_rss)
-        items_xml.extend(existing_items)
-    else:
-        # Add new change items to the feed
-        for ch in changes:
-            type_label, model, version = ch["key"]
-            link = AZURE_OPENAI_LINK
-            title = ch["message"]
-            desc_lines = []
-            if ch["type"] == "new":
-                desc_lines.append("New row detected in Current models table.")
-            elif ch["type"] == "update":
-                for field, (a, b) in ch.get("diffs", {}).items():
-                    desc_lines.append(f"{field}: '{a}' → '{b}'")
-            elif ch["type"] == "baseline":
-                desc_lines.append("Initial baseline snapshot created.")
-            description = "\n".join(desc_lines)
-            # Deterministic GUID derived from the CHANGE CONTENT, not the wall
-            # clock. The previous form embedded now.timestamp() (and a
-            # per-process-salted hash()), so an identical change re-detected on a
-            # later run got a brand-new GUID and RSS consumers (e.g. Slack)
-            # re-posted it as new. Keying on the actual field transitions means
-            # the same change always yields the same GUID and is de-duplicated
-            # downstream.
-            if ch["type"] == "update":
-                change_sig = ";".join(
-                    f"{f}:{a}=>{b}" for f, (a, b) in sorted(ch.get("diffs", {}).items())
-                )
-            else:
-                change_sig = ch["type"]
-            guid = f"{type_label}|{model}|{version}|{change_sig}"
-            items_xml.append(f"""    <item>
-      <title>{escape_xml(title)}</title>
-      <link>{link}</link>
-      <guid isPermaLink="false">{escape_xml(guid)}</guid>
-      <pubDate>{pubdate}</pubDate>
-      <description>{escape_xml(description)}</description>
-    </item>""")
-        
-        # Also include existing items (new items first, then existing)
-        existing_items = read_existing_rss_items(out_rss)
-        items_xml.extend(existing_items)
+    history = read_existing_rss_items(out_rss)
+    latest = {}
+    for item in history:
+        guid = item.findtext("guid")
+        key = tuple(guid.split("|", 3)[:3])
+        latest.setdefault(key, (guid, item.findtext("title")))
+    for key, title in changes:
+        previous_guid, previous_title = latest.get(key, ("", None))
+        # Legacy feeds omitted removals, so their last "Added" can legitimately
+        # precede another addition. Only suppress retries of our own items.
+        if title == previous_title and previous_guid.rsplit("|", 1)[-1].startswith("sha256:"):
+            continue
+        # Include the previous event so a genuine re-addition or recurring
+        # date transition gets a new identity, while retries are idempotent.
+        signature = hashlib.sha256(f"{previous_guid}\n{title}".encode()).hexdigest()
+        item = ET.SubElement(channel, "item")
+        ET.SubElement(item, "title").text = title
+        ET.SubElement(item, "guid", isPermaLink="false").text = "|".join((*key, f"sha256:{signature}"))
+        ET.SubElement(item, "pubDate").text = pubdate
+    channel.extend(history)
+    ET.indent(rss, space="  ")
+    ET.ElementTree(rss).write(out_rss, encoding="utf-8", xml_declaration=True)
 
-    rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>{escape_xml(channel_title)}</title>
-    <link>{channel_link}</link>
-    <description>{escape_xml(channel_desc)}</description>
-    <language>en-us</language>
-    <pubDate>{pubdate}</pubDate>
-{''.join(items_xml)}
-  </channel>
-</rss>"""
-    with open(out_rss, "w", encoding="utf-8") as f:
-        f.write(rss_xml)
-
-def escape_xml(s: str) -> str:
-    return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 def main():
     ap = argparse.ArgumentParser()
@@ -402,19 +371,15 @@ def main():
     old_snapshot = load_snapshot(snapshot_path)
     changes, new_snapshot = compare_snapshots(old_snapshot, rows)
 
-    # Save snapshot and RSS
-    save_snapshot(new_snapshot, snapshot_path)
-
-    # If no previous snapshot existed, include a baseline entry
     if not old_snapshot:
-        changes = [{"type": "baseline", "key": ("-", "-", "-"), "message": "Baseline created; snapshot initialized."}]
-
+        changes = []
     write_rss(changes, out_rss)
+    save_snapshot(new_snapshot, snapshot_path)
 
     print(f"Wrote CSV: {out_csv}")
     print(f"Wrote RSS: {out_rss}")
     print(f"Snapshot: {snapshot_path}")
-    if changes and changes[0].get("type") == "baseline":
+    if not old_snapshot:
         print("Baseline created: no change entries yet.")
     else:
         print(f"Detected {len(changes)} change(s).")
