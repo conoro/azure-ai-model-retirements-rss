@@ -1,1740 +1,1135 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
-    <title>Azure OpenAI Current Models – Changes</title>
+    <title>Azure OpenAI model changes</title>
     <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule</link>
-    <description>RSS feed of changes (new rows or field updates) detected in the 'Current models' tables.</description>
+    <description>Model additions, removals and retirement date changes.</description>
     <language>en-us</language>
-    <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 05:34:12 +0000</pubDate>
     <item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-03-20: Replacement model: '' → 'gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-03-20|Replacement model:=&gt;gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-12-15: Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-12-15|Replacement model:=&gt;gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-03-20: Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-03-20|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-12-15: Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-12-15|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe 2025-03-20: Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe|2025-03-20|Replacement model:=&gt;gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe-diarize 2025-10-15: Replacement model: '' → 'Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe-diarize|2025-10-15|Replacement model:=&gt;Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio 2025-08-28: Replacement model: '' → 'gpt-audio-1.5'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-audio|2025-08-28|Replacement model:=&gt;gpt-audio-1.5</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-audio-1.5'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-10-06: Replacement model: '' → 'gpt-audio-1.5'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-10-06|Replacement model:=&gt;gpt-audio-1.5</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-audio-1.5'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-12-15: Replacement model: '' → 'gpt-audio-1.5'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-12-15|Replacement model:=&gt;gpt-audio-1.5</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-audio-1.5'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-live-1 2026-09-10: Replacement model: '' → 'gpt-live-1.1'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-live-1|2026-09-10|Replacement model:=&gt;gpt-live-1.1</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-live-1.1'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime 2025-08-28: Replacement model: '' → 'gpt-realtime-2.1'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime|2025-08-28|Replacement model:=&gt;gpt-realtime-2.1</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-realtime-2.1'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-1.5 2026-02-23: Replacement model: '' → 'gpt-realtime-2.1'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-1.5|2026-02-23|Replacement model:=&gt;gpt-realtime-2.1</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-realtime-2.1'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Replacement model: '' → 'gpt-realtime-2.1-mini'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|Replacement model:=&gt;gpt-realtime-2.1-mini</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-realtime-2.1-mini'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Replacement model: '' → 'gpt-realtime-2.1-mini'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|Replacement model:=&gt;gpt-realtime-2.1-mini</guid>
-      <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Replacement model: '' → 'gpt-realtime-2.1-mini'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] tts 001: Retirement date: '2026-12-15' → '2027-01-20', Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+      <title>Retirement date · tts (001) · 2026-12-15 → 2027-01-20</title>
       <guid isPermaLink="false">Azure OpenAI|tts|001|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8;Retirement date:2026-12-15=&gt;2027-01-20</guid>
       <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-01-20'
-Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] tts-hd 001: Retirement date: '2026-12-15' → '2027-01-20', Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · tts-hd (001) · 2026-12-15 → 2027-01-20</title>
       <guid isPermaLink="false">Azure OpenAI|tts-hd|001|Replacement model:=&gt;Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8;Retirement date:2026-12-15=&gt;2027-01-20</guid>
       <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-01-20'
-Replacement model: '' → 'Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8'</description>
-    </item>    <item>
-      <title>Updated fields for [Azure OpenAI] whisper 001: Retirement date: '2026-12-15' → '2027-02-26', Replacement model: '' → 'Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech 5'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · whisper (001) · 2026-12-15 → 2027-02-26</title>
       <guid isPermaLink="false">Azure OpenAI|whisper|001|Replacement model:=&gt;Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech 5;Retirement date:2026-12-15=&gt;2027-02-26</guid>
       <pubDate>Thu, 10 Dec 2026 21:41:27 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-02-26'
-Replacement model: '' → 'Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech 5'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] codex-mini 2025-05-16: Retirement date: '2026-11-15' → '2026-11-17'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · codex-mini (2025-05-16) · 2026-11-15 → 2026-11-17</title>
       <guid isPermaLink="false">Azure OpenAI|codex-mini|2025-05-16|Retirement date:2026-11-15=&gt;2026-11-17</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2026-11-15' → '2026-11-17'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-03-20: Retirement date: '2026-10-15' → '2027-01-20'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-transcribe (2025-03-20) · 2026-10-15 → 2027-01-20</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-03-20|Retirement date:2026-10-15=&gt;2027-01-20</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2026-10-15' → '2027-01-20'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-03-20: Retirement date: '2026-10-15' → '2027-01-20'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-tts (2025-03-20) · 2026-10-15 → 2027-01-20</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-03-20|Retirement date:2026-10-15=&gt;2027-01-20</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2026-10-15' → '2027-01-20'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe 2025-03-20: Retirement date: '2026-10-15' → '2027-02-26'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-transcribe (2025-03-20) · 2026-10-15 → 2027-02-26</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe|2025-03-20|Retirement date:2026-10-15=&gt;2027-02-26</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2026-10-15' → '2027-02-26'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-6-astra 2026-09-03</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-6-astra (2026-09-03)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-6-astra|2026-09-03|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-6-luna 2026-09-22</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-6-luna (2026-09-22)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-6-luna|2026-09-22|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-6-sol 2026-09-22</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-6-sol (2026-09-22)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-6-sol|2026-09-22|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-6.1-sol 2026-09-29</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-6.1-sol (2026-09-29)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-6.1-sol|2026-09-29|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-6.1-terra 2026-10-26</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-6.1-terra (2026-10-26)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-6.1-terra|2026-10-26|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-chat-latest 2026-10-07: Retirement date: '2027-05-18' → '2027-02-02'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-chat-latest (2026-10-07) · 2027-05-18 → 2027-02-02</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-10-07|Retirement date:2027-05-18=&gt;2027-02-02</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2027-05-18' → '2027-02-02'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-1 2025-04-15: Retirement date: '2026-10-23' → '2026-10-28'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-1 (2025-04-15) · 2026-10-23 → 2026-10-28</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1|2025-04-15|Retirement date:2026-10-23=&gt;2026-10-28</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2026-10-23' → '2026-10-28'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-live-1 2026-09-10</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-live-1 (2026-09-10)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-live-1|2026-09-10|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-live-transcribe 2026-07-28</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-live-transcribe (2026-07-28)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-live-transcribe|2026-07-28|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2.1 2026-07-07: Retirement date: '2027-06-25' → '2027-07-31'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-2.1 (2026-07-07) · 2027-06-25 → 2027-07-31</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1|2026-07-07|Retirement date:2027-06-25=&gt;2027-07-31</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2027-06-25' → '2027-07-31'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2.1-mini 2026-07-07: Retirement date: '2027-06-25' → '2027-07-31'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-2.1-mini (2026-07-07) · 2027-06-25 → 2027-07-31</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1-mini|2026-07-07|Retirement date:2027-06-25=&gt;2027-07-31</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2027-06-25' → '2027-07-31'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21 / 2027-04-06' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 / 2027-04-06 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|Retirement date:2026-09-21 / 2027-04-06=&gt;2027-04-06</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2026-09-21 / 2027-04-06' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15 / 2027-06-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 / 2027-06-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|Retirement date:2026-12-15 / 2027-06-15=&gt;2027-06-15</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>Retirement date: '2026-12-15 / 2027-06-15' → '2027-06-15'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-realtime-translate 2026-05-06</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-realtime-translate (2026-05-06)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-translate|2026-05-06|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-realtime-whisper 2026-05-06</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-realtime-whisper (2026-05-06)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-whisper|2026-05-06|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-transcribe 2026-07-28</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-transcribe (2026-07-28)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-transcribe|2026-07-28|new</guid>
       <pubDate>Thu, 19 Nov 2026 14:58:03 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-1.5 2025-12-16: Retirement date: '2026-12-16' → '2027-06-16'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-1.5 (2025-12-16) · 2026-12-16 → 2027-06-16</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1.5|2025-12-16|Retirement date:2026-12-16=&gt;2027-06-16</guid>
       <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Retirement date: '2026-12-16' → '2027-06-16'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1 2024-12-17: Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o1|2024-12-17|Replacement model:gpt-5.6-sol=&gt;gpt-5.6-sol 4</guid>
-      <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1-pro 2025-03-19: Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o1-pro|2025-03-19|Replacement model:gpt-5.6-sol=&gt;gpt-5.6-sol 4</guid>
-      <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3 2025-04-16: Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o3|2025-04-16|Replacement model:gpt-5.6-sol=&gt;gpt-5.6-sol 4</guid>
-      <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-deep-research 2025-06-26: Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o3-deep-research|2025-06-26|Replacement model:gpt-5.6-sol=&gt;gpt-5.6-sol 4</guid>
-      <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-mini 2025-01-31: Replacement model: 'gpt-5.6-terra' → 'gpt-5.6-terra 4'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o3-mini|2025-01-31|Replacement model:gpt-5.6-terra=&gt;gpt-5.6-terra 4</guid>
-      <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.6-terra' → 'gpt-5.6-terra 4'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-pro 2025-06-10: Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o3-pro|2025-06-10|Replacement model:gpt-5.6-sol=&gt;gpt-5.6-sol 4</guid>
-      <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.6-sol' → 'gpt-5.6-sol 4'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o4-mini 2025-04-16: Replacement model: 'gpt-5.6-terra' → 'gpt-5.6-terra 4'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o4-mini|2025-04-16|Replacement model:gpt-5.6-terra=&gt;gpt-5.6-terra 4</guid>
-      <pubDate>Wed, 18 Nov 2026 23:43:52 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.6-terra' → 'gpt-5.6-terra 4'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-mini 2025-04-14: Retirement date: '2027-04-14' → '2027-04-14 3'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1-mini|2025-04-14|Retirement date:2027-04-14=&gt;2027-04-14 3</guid>
-      <pubDate>Sat, 31 Oct 2026 11:28:24 +0000</pubDate>
-      <description>Retirement date: '2027-04-14' → '2027-04-14 3'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-05-13: Retirement date: '2026-12-09' → '2027-01-14 2', Replacement model: 'gpt-5.6-sol' → 'gpt-5.1 (2025-11-13)'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-05-13) · 2026-12-09 → 2027-01-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-05-13|Replacement model:gpt-5.6-sol=&gt;gpt-5.1 (2025-11-13);Retirement date:2026-12-09=&gt;2027-01-14 2</guid>
       <pubDate>Sat, 31 Oct 2026 11:28:24 +0000</pubDate>
-      <description>Retirement date: '2026-12-09' → '2027-01-14 2'
-Replacement model: 'gpt-5.6-sol' → 'gpt-5.1 (2025-11-13)'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-08-06: Retirement date: '2027-04-14' → '2027-04-14 3'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-08-06|Retirement date:2027-04-14=&gt;2027-04-14 3</guid>
-      <pubDate>Sat, 31 Oct 2026 11:28:24 +0000</pubDate>
-      <description>Retirement date: '2027-04-14' → '2027-04-14 3'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-11-20: Retirement date: '2027-04-14' → '2027-04-14 3'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-11-20|Retirement date:2027-04-14=&gt;2027-04-14 3</guid>
-      <pubDate>Sat, 31 Oct 2026 11:28:24 +0000</pubDate>
-      <description>Retirement date: '2027-04-14' → '2027-04-14 3'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini 2024-07-18: Retirement date: '2027-04-14' → '2027-04-14 3'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini|2024-07-18|Retirement date:2027-04-14=&gt;2027-04-14 3</guid>
-      <pubDate>Sat, 31 Oct 2026 11:28:24 +0000</pubDate>
-      <description>Retirement date: '2027-04-14' → '2027-04-14 3'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-mini 2025-08-07: Retirement date: '2027-02-09' → '2027-07-13'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-mini (2025-08-07) · 2027-02-09 → 2027-07-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-mini|2025-08-07|Retirement date:2027-02-09=&gt;2027-07-13</guid>
       <pubDate>Sat, 31 Oct 2026 11:28:24 +0000</pubDate>
-      <description>Retirement date: '2027-02-09' → '2027-07-13'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.1 2025-11-13: Retirement date: '2027-05-15' → '2027-07-13'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.1 (2025-11-13) · 2027-05-15 → 2027-07-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.1|2025-11-13|Retirement date:2027-05-15=&gt;2027-07-13</guid>
       <pubDate>Sat, 31 Oct 2026 11:28:24 +0000</pubDate>
-      <description>Retirement date: '2027-05-15' → '2027-07-13'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2 2026-05-06: Retirement date: '—' → '2027-01-20'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-2 (2026-05-06) · unspecified → 2027-01-20</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2|2026-05-06|Retirement date:—=&gt;2027-01-20</guid>
       <pubDate>Sat, 24 Oct 2026 10:02:23 +0000</pubDate>
-      <description>Retirement date: '—' → '2027-01-20'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-chat-latest 2026-05-05: Retirement date: '2026-08-05' → '2026-11-17'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-chat-latest (2026-05-05) · 2026-08-05 → 2026-11-17</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-05-05|Retirement date:2026-08-05=&gt;2026-11-17</guid>
       <pubDate>Thu, 15 Oct 2026 10:36:55 +0000</pubDate>
-      <description>Retirement date: '2026-08-05' → '2026-11-17'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-chat-latest 2026-05-28: Retirement date: '2026-08-28' → '2026-12-08'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-chat-latest (2026-05-28) · 2026-08-28 → 2026-12-08</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-05-28|Retirement date:2026-08-28=&gt;2026-12-08</guid>
       <pubDate>Thu, 15 Oct 2026 10:36:55 +0000</pubDate>
-      <description>Retirement date: '2026-08-28' → '2026-12-08'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-chat-latest 2026-06-24: Retirement date: '2026-09-24' → '2026-11-17'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-chat-latest (2026-06-24) · 2026-09-24 → 2026-11-17</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-06-24|Retirement date:2026-09-24=&gt;2026-11-17</guid>
       <pubDate>Thu, 15 Oct 2026 10:36:55 +0000</pubDate>
-      <description>Retirement date: '2026-09-24' → '2026-11-17'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-chat-latest 2026-08-06: Retirement date: '2026-12-02' → '2027-01-12'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-chat-latest (2026-08-06) · 2026-12-02 → 2027-01-12</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-08-06|Retirement date:2026-12-02=&gt;2027-01-12</guid>
       <pubDate>Thu, 15 Oct 2026 10:36:55 +0000</pubDate>
-      <description>Retirement date: '2026-12-02' → '2027-01-12'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-chat-latest 2026-10-07</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-chat-latest (2026-10-07)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-10-07|new</guid>
       <pubDate>Thu, 15 Oct 2026 10:36:55 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Retirement date: '2026-10-14' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-nano (2025-04-14) · 2026-10-14 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|Retirement date:2026-10-14=&gt;2027-04-14</guid>
       <pubDate>Thu, 08 Oct 2026 22:41:30 +0000</pubDate>
-      <description>Retirement date: '2026-10-14' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1 2025-04-14: Lifecycle status: 'Legacy' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1|2025-04-14|Lifecycle status:Legacy=&gt;Deprecated</guid>
-      <pubDate>Thu, 24 Sep 2026 10:50:27 +0000</pubDate>
-      <description>Lifecycle status: 'Legacy' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-mini 2025-04-14: Lifecycle status: 'Legacy' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1-mini|2025-04-14|Lifecycle status:Legacy=&gt;Deprecated</guid>
-      <pubDate>Thu, 24 Sep 2026 10:50:27 +0000</pubDate>
-      <description>Lifecycle status: 'Legacy' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Lifecycle status: 'Legacy' → 'Deprecated', Retirement date: '2027-04-14' → '2026-10-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-nano (2025-04-14) · 2027-04-14 → 2026-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|Lifecycle status:Legacy=&gt;Deprecated;Retirement date:2027-04-14=&gt;2026-10-14</guid>
       <pubDate>Thu, 24 Sep 2026 10:50:27 +0000</pubDate>
-      <description>Lifecycle status: 'Legacy' → 'Deprecated'
-Retirement date: '2027-04-14' → '2026-10-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-05-13: Retirement date: '2026-10-01' → '2026-12-09', Replacement model: 'gpt-5.1' → 'gpt-5.6-sol'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-05-13) · 2026-10-01 → 2026-12-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-05-13|Replacement model:gpt-5.1=&gt;gpt-5.6-sol;Retirement date:2026-10-01=&gt;2026-12-09</guid>
       <pubDate>Thu, 24 Sep 2026 10:50:27 +0000</pubDate>
-      <description>Retirement date: '2026-10-01' → '2026-12-09'
-Replacement model: 'gpt-5.1' → 'gpt-5.6-sol'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2 2026-05-06: Retirement date: '2026-08-31' → '—', Replacement model: '' → 'gpt-realtime-2.1'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-2 (2026-05-06) · 2026-08-31 → unspecified</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2|2026-05-06|Replacement model:=&gt;gpt-realtime-2.1;Retirement date:2026-08-31=&gt;—</guid>
       <pubDate>Wed, 23 Sep 2026 20:53:58 +0000</pubDate>
-      <description>Retirement date: '2026-08-31' → '—'
-Replacement model: '' → 'gpt-realtime-2.1'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2.1 2026-07-07: Lifecycle status: 'Preview' → 'Generally Available'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1|2026-07-07|Lifecycle status:Preview=&gt;Generally Available</guid>
-      <pubDate>Sat, 19 Sep 2026 10:01:42 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Generally Available'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2.1-mini 2026-07-07: Lifecycle status: 'Preview' → 'Generally Available'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1-mini|2026-07-07|Lifecycle status:Preview=&gt;Generally Available</guid>
-      <pubDate>Sat, 19 Sep 2026 10:01:42 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Generally Available'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Retirement date: '2026-10-14' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-nano (2025-04-14) · 2026-10-14 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|Retirement date:2026-10-14=&gt;2027-04-14</guid>
       <pubDate>Fri, 18 Sep 2026 20:12:29 +0000</pubDate>
-      <description>Retirement date: '2026-10-14' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Retirement date: '2027-04-14' → '2026-10-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-nano (2025-04-14) · 2027-04-14 → 2026-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|Retirement date:2027-04-14=&gt;2026-10-14</guid>
       <pubDate>Wed, 16 Sep 2026 20:42:04 +0000</pubDate>
-      <description>Retirement date: '2027-04-14' → '2026-10-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-1.5 2025-12-16: Retirement date: '2027-06-16' → '2026-12-16'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-1.5 (2025-12-16) · 2027-06-16 → 2026-12-16</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1.5|2025-12-16|Retirement date:2027-06-16=&gt;2026-12-16</guid>
       <pubDate>Wed, 16 Sep 2026 20:42:04 +0000</pubDate>
-      <description>Retirement date: '2027-06-16' → '2026-12-16'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1 2024-12-17: Retirement date: '2026-10-21' → '2026-11-19'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o1 (2024-12-17) · 2026-10-21 → 2026-11-19</title>
       <guid isPermaLink="false">Azure OpenAI|o1|2024-12-17|Retirement date:2026-10-21=&gt;2026-11-19</guid>
       <pubDate>Sat, 12 Sep 2026 09:51:17 +0000</pubDate>
-      <description>Retirement date: '2026-10-21' → '2026-11-19'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1-pro 2025-03-19: Lifecycle status: 'Generally Available' → 'Deprecated', Retirement date: '2026-10-21' → '2026-11-19'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o1-pro (2025-03-19) · 2026-10-21 → 2026-11-19</title>
       <guid isPermaLink="false">Azure OpenAI|o1-pro|2025-03-19|Lifecycle status:Generally Available=&gt;Deprecated;Retirement date:2026-10-21=&gt;2026-11-19</guid>
       <pubDate>Sat, 12 Sep 2026 09:51:17 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'
-Retirement date: '2026-10-21' → '2026-11-19'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3 2025-04-16: Lifecycle status: 'Generally Available' → 'Deprecated', Retirement date: '2026-10-21' → '2026-11-19'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o3 (2025-04-16) · 2026-10-21 → 2026-11-19</title>
       <guid isPermaLink="false">Azure OpenAI|o3|2025-04-16|Lifecycle status:Generally Available=&gt;Deprecated;Retirement date:2026-10-21=&gt;2026-11-19</guid>
       <pubDate>Sat, 12 Sep 2026 09:51:17 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'
-Retirement date: '2026-10-21' → '2026-11-19'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-deep-research 2025-06-26: Lifecycle status: 'Generally Available' → 'Deprecated', Retirement date: '2026-12-26' → '2026-11-19', Replacement model: '' → 'gpt-5.6-sol'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o3-deep-research (2025-06-26) · 2026-12-26 → 2026-11-19</title>
       <guid isPermaLink="false">Azure OpenAI|o3-deep-research|2025-06-26|Lifecycle status:Generally Available=&gt;Deprecated;Replacement model:=&gt;gpt-5.6-sol;Retirement date:2026-12-26=&gt;2026-11-19</guid>
       <pubDate>Sat, 12 Sep 2026 09:51:17 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'
-Retirement date: '2026-12-26' → '2026-11-19'
-Replacement model: '' → 'gpt-5.6-sol'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-mini 2025-01-31: Retirement date: '2026-10-01' → '2026-11-19', Replacement model: 'o4-mini' → 'gpt-5.6-terra'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o3-mini (2025-01-31) · 2026-10-01 → 2026-11-19</title>
       <guid isPermaLink="false">Azure OpenAI|o3-mini|2025-01-31|Replacement model:o4-mini=&gt;gpt-5.6-terra;Retirement date:2026-10-01=&gt;2026-11-19</guid>
       <pubDate>Sat, 12 Sep 2026 09:51:17 +0000</pubDate>
-      <description>Retirement date: '2026-10-01' → '2026-11-19'
-Replacement model: 'o4-mini' → 'gpt-5.6-terra'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-pro 2025-06-10: Lifecycle status: 'Generally Available' → 'Deprecated', Retirement date: '2026-12-17' → '2026-11-19', Replacement model: '' → 'gpt-5.6-sol'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o3-pro (2025-06-10) · 2026-12-17 → 2026-11-19</title>
       <guid isPermaLink="false">Azure OpenAI|o3-pro|2025-06-10|Lifecycle status:Generally Available=&gt;Deprecated;Replacement model:=&gt;gpt-5.6-sol;Retirement date:2026-12-17=&gt;2026-11-19</guid>
       <pubDate>Sat, 12 Sep 2026 09:51:17 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'
-Retirement date: '2026-12-17' → '2026-11-19'
-Replacement model: '' → 'gpt-5.6-sol'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o4-mini 2025-04-16: Retirement date: '2026-10-16' → '2026-11-19', Replacement model: '' → 'gpt-5.6-terra'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o4-mini (2025-04-16) · 2026-10-16 → 2026-11-19</title>
       <guid isPermaLink="false">Azure OpenAI|o4-mini|2025-04-16|Replacement model:=&gt;gpt-5.6-terra;Retirement date:2026-10-16=&gt;2026-11-19</guid>
       <pubDate>Sat, 12 Sep 2026 09:51:17 +0000</pubDate>
-      <description>Retirement date: '2026-10-16' → '2026-11-19'
-Replacement model: '' → 'gpt-5.6-terra'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-image-2.5-flare 2026-09-09</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-image-2.5-flare (2026-09-09)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-2.5-flare|2026-09-09|new</guid>
       <pubDate>Thu, 10 Sep 2026 20:15:45 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-image-2.5-sunburst 2026-09-09</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-image-2.5-sunburst (2026-09-09)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-2.5-sunburst|2026-09-09|new</guid>
       <pubDate>Thu, 10 Sep 2026 20:15:45 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] sora-2 2025-12-08: Retirement date: '2026-09-15' → '2026-10-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · sora-2 (2025-12-08) · 2026-09-15 → 2026-10-15</title>
       <guid isPermaLink="false">Azure OpenAI|sora-2|2025-12-08|Retirement date:2026-09-15=&gt;2026-10-15</guid>
       <pubDate>Tue, 25 Aug 2026 06:31:26 +0000</pubDate>
-      <description>Retirement date: '2026-09-15' → '2026-10-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1 2025-04-14: Lifecycle status: 'Deprecated' → 'Legacy'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1|2025-04-14|Lifecycle status:Deprecated=&gt;Legacy</guid>
-      <pubDate>Thu, 20 Aug 2026 06:30:33 +0000</pubDate>
-      <description>Lifecycle status: 'Deprecated' → 'Legacy'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-mini 2025-04-14: Lifecycle status: 'Deprecated' → 'Legacy'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1-mini|2025-04-14|Lifecycle status:Deprecated=&gt;Legacy</guid>
-      <pubDate>Thu, 20 Aug 2026 06:30:33 +0000</pubDate>
-      <description>Lifecycle status: 'Deprecated' → 'Legacy'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Lifecycle status: 'Deprecated' → 'Legacy', Retirement date: '2026-10-14' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-nano (2025-04-14) · 2026-10-14 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|Lifecycle status:Deprecated=&gt;Legacy;Retirement date:2026-10-14=&gt;2027-04-14</guid>
       <pubDate>Thu, 20 Aug 2026 06:30:33 +0000</pubDate>
-      <description>Lifecycle status: 'Deprecated' → 'Legacy'
-Retirement date: '2026-10-14' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-11-20: Lifecycle status: 'Deprecated' → 'Legacy'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-11-20|Lifecycle status:Deprecated=&gt;Legacy</guid>
-      <pubDate>Thu, 20 Aug 2026 06:30:33 +0000</pubDate>
-      <description>Lifecycle status: 'Deprecated' → 'Legacy'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-chat-latest 2026-06-24: Retirement date: '2026-08-28' → '2026-09-24'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-chat-latest (2026-06-24) · 2026-08-28 → 2026-09-24</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-06-24|Retirement date:2026-08-28=&gt;2026-09-24</guid>
       <pubDate>Sat, 15 Aug 2026 06:22:17 +0000</pubDate>
-      <description>Retirement date: '2026-08-28' → '2026-09-24'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-chat-latest 2026-08-06</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-chat-latest (2026-08-06)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-08-06|new</guid>
       <pubDate>Sat, 15 Aug 2026 06:22:17 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2026-09-21 / 2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2026-09-21 / 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|Retirement date:2026-09-21=&gt;2026-09-21 / 2027-04-06</guid>
       <pubDate>Mon, 10 Aug 2026 07:14:11 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2026-09-21 / 2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2026-12-15 / 2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2026-12-15 / 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|Retirement date:2026-12-15=&gt;2026-12-15 / 2027-06-15</guid>
       <pubDate>Mon, 10 Aug 2026 07:14:11 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2026-12-15 / 2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-7877593507109203746</guid>
       <pubDate>Sun, 09 Aug 2026 18:27:34 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-4600702013794880104</guid>
       <pubDate>Sun, 09 Aug 2026 18:27:34 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|970513455047170405</guid>
       <pubDate>Sun, 09 Aug 2026 06:40:14 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|912757463716884012</guid>
       <pubDate>Sun, 09 Aug 2026 06:40:14 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|7401234032951028015</guid>
       <pubDate>Sat, 08 Aug 2026 18:24:11 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|6460791466163436825</guid>
       <pubDate>Sat, 08 Aug 2026 18:24:11 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|2869664748730831105</guid>
       <pubDate>Sat, 08 Aug 2026 06:37:06 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-8496985738226921210</guid>
       <pubDate>Sat, 08 Aug 2026 06:37:06 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-926182652778060263</guid>
       <pubDate>Fri, 07 Aug 2026 18:41:59 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-8444128381419560108</guid>
       <pubDate>Fri, 07 Aug 2026 18:41:59 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|7345717175743115266</guid>
       <pubDate>Fri, 07 Aug 2026 07:01:38 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-5842983397169529130</guid>
       <pubDate>Fri, 07 Aug 2026 07:01:38 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-8721617341777506836</guid>
       <pubDate>Thu, 06 Aug 2026 23:51:01 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-7268471255499653967</guid>
       <pubDate>Thu, 06 Aug 2026 23:51:01 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|6845010656028936382</guid>
       <pubDate>Thu, 06 Aug 2026 08:18:40 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-5410885155622974279</guid>
       <pubDate>Thu, 06 Aug 2026 08:18:40 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-6107755092462360688</guid>
       <pubDate>Wed, 05 Aug 2026 19:17:08 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-7970961741019232214</guid>
       <pubDate>Wed, 05 Aug 2026 19:17:08 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|4361887428461643150</guid>
       <pubDate>Wed, 05 Aug 2026 08:21:23 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-4001080704102263615</guid>
       <pubDate>Wed, 05 Aug 2026 08:21:23 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-2643076495466805401</guid>
       <pubDate>Tue, 04 Aug 2026 19:19:32 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-3916163043719319912</guid>
       <pubDate>Tue, 04 Aug 2026 19:19:32 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|4088714882936407235</guid>
       <pubDate>Tue, 04 Aug 2026 08:23:45 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|6330781347625320933</guid>
       <pubDate>Tue, 04 Aug 2026 08:23:45 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2027-04-06' → '2026-09-21'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2027-04-06 → 2026-09-21</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-3966228381861501323</guid>
       <pubDate>Mon, 03 Aug 2026 19:20:53 +0000</pubDate>
-      <description>Retirement date: '2027-04-06' → '2026-09-21'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2027-06-15' → '2026-12-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2027-06-15 → 2026-12-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-2935342077691357700</guid>
       <pubDate>Mon, 03 Aug 2026 19:20:53 +0000</pubDate>
-      <description>Retirement date: '2027-06-15' → '2026-12-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini 2024-07-18: Replacement model: 'gpt-4.1-mini' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini|2024-07-18|167602564120830419</guid>
-      <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Replacement model: 'gpt-4.1-mini' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-transcribe (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-12-15|-913066296366884456</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-tts (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-12-15|-5788201134430937003</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe-diarize 2025-10-15: Retirement date: '2026-10-15' → '2027-04-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-transcribe-diarize (2025-10-15) · 2026-10-15 → 2027-04-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe-diarize|2025-10-15|3421275436602015363</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-10-15' → '2027-04-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5 2025-08-07: Retirement date: '2027-02-06' → '2027-02-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5 (2025-08-07) · 2027-02-06 → 2027-02-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5|2025-08-07|176350433155198811</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-06' → '2027-02-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-mini 2025-08-07: Retirement date: '2027-02-06' → '2027-02-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-mini (2025-08-07) · 2027-02-06 → 2027-02-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-mini|2025-08-07|-8462351507452691418</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-06' → '2027-02-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-nano 2025-08-07: Retirement date: '2027-02-06' → '2027-02-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-nano (2025-08-07) · 2027-02-06 → 2027-02-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-nano|2025-08-07|-3717503938209341282</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-06' → '2027-02-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.1-codex-max 2025-12-04: Retirement date: '2026-12-05' → '2027-05-18'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.1-codex-max (2025-12-04) · 2026-12-05 → 2027-05-18</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.1-codex-max|2025-12-04|113640257690867032</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-05' → '2027-05-18'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2 2025-12-11: Retirement date: '2026-12-12' → '2027-06-08'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2 (2025-12-11) · 2026-12-12 → 2027-06-08</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2|2025-12-11|-6861073000074545379</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-12' → '2027-06-08'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-codex 2026-01-14: Retirement date: '2027-01-14' → '2027-07-13'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-codex (2026-01-14) · 2027-01-14 → 2027-07-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-codex|2026-01-14|-6036199488588754660</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-01-14' → '2027-07-13'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.3-codex 2026-02-24: Retirement date: '2027-02-25' → '2027-08-24'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.3-codex (2026-02-24) · 2027-02-25 → 2027-08-24</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.3-codex|2026-02-24|3110905726350101414</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-25' → '2027-08-24'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.4 2026-03-05: Retirement date: '2027-03-05' → '2027-09-02'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.4 (2026-03-05) · 2027-03-05 → 2027-09-02</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4|2026-03-05|3819238327074803932</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-03-05' → '2027-09-02'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.4-mini 2026-03-17: Retirement date: '2027-03-18' → '2027-09-21'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.4-mini (2026-03-17) · 2027-03-18 → 2027-09-21</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4-mini|2026-03-17|-7680034745462899459</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-03-18' → '2027-09-21'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.4-nano 2026-03-17: Retirement date: '2027-03-18' → '2027-09-21'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.4-nano (2026-03-17) · 2027-03-18 → 2027-09-21</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4-nano|2026-03-17|8514657585949154387</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-03-18' → '2027-09-21'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.4-pro 2026-03-05: Retirement date: '2027-03-06' → '2027-09-07'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.4-pro (2026-03-05) · 2027-03-06 → 2027-09-07</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4-pro|2026-03-05|1725510248644100790</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-03-06' → '2027-09-07'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.5 2026-04-24: Retirement date: '2027-04-23' → '2027-10-26'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.5 (2026-04-24) · 2027-04-23 → 2027-10-26</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.5|2026-04-24|6951373113962680313</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-04-23' → '2027-10-26'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.6-luna 2026-07-09: Retirement date: '2027-07-09' → '2028-01-11'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.6-luna (2026-07-09) · 2027-07-09 → 2028-01-11</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.6-luna|2026-07-09|2127416970613865621</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-07-09' → '2028-01-11'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.6-sol 2026-07-09: Retirement date: '2027-07-09' → '2028-01-11'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.6-sol (2026-07-09) · 2027-07-09 → 2028-01-11</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.6-sol|2026-07-09|4875887668058320862</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-07-09' → '2028-01-11'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.6-terra 2026-07-09: Retirement date: '2027-07-09' → '2028-01-11'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.6-terra (2026-07-09) · 2027-07-09 → 2028-01-11</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.6-terra|2026-07-09|-2682142015713001469</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-07-09' → '2028-01-11'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio 2025-08-28: Retirement date: '2027-02-28' → '2027-03-02'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-audio (2025-08-28) · 2027-02-28 → 2027-03-02</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio|2025-08-28|2214577868936793684</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-28' → '2027-03-02'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio-1.5 2026-02-23: Retirement date: '2027-02-23' → '2027-08-24'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-audio-1.5 (2026-02-23) · 2027-02-23 → 2027-08-24</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio-1.5|2026-02-23|-3900648307023729615</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-23' → '2027-08-24'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-audio-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-10-06|4402728909507394283</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-audio-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-12-15|6889314019762324705</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-1.5 2025-12-16: Retirement date: '2026-12-16' → '2027-06-16'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-1.5 (2025-12-16) · 2026-12-16 → 2027-06-16</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1.5|2025-12-16|-6034381641621633316</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-16' → '2027-06-16'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-2 2026-04-21: Retirement date: '2027-04-21' → '2027-10-21'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-2 (2026-04-21) · 2027-04-21 → 2027-10-21</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-2|2026-04-21|-9060101506983213777</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-04-21' → '2027-10-21'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime 2025-08-28: Retirement date: '2027-02-28' → '2027-03-02'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime (2025-08-28) · 2027-02-28 → 2027-03-02</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime|2025-08-28|1543154071610401873</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-28' → '2027-03-02'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-1.5 2026-02-23: Retirement date: '2027-02-23' → '2027-08-24'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-1.5 (2026-02-23) · 2027-02-23 → 2027-08-24</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-1.5|2026-02-23|341160095632297097</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2027-02-23' → '2027-08-24'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2027-04-06'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2027-04-06</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|8238359998098659681</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2027-04-06'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: '2026-12-15' → '2027-06-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · 2026-12-15 → 2027-06-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-7920672983824213486</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-15' → '2027-06-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-pro 2025-06-10: Retirement date: '2026-12-10' → '2026-12-17'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o3-pro (2025-06-10) · 2026-12-10 → 2026-12-17</title>
       <guid isPermaLink="false">Azure OpenAI|o3-pro|2025-06-10|5504877150345554781</guid>
       <pubDate>Thu, 30 Jul 2026 19:12:09 +0000</pubDate>
-      <description>Retirement date: '2026-12-10' → '2026-12-17'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Lifecycle status: 'Retired' → 'Generally Available', Retirement date: '2026-07-23' → '2026-09-21'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-07-23 → 2026-09-21</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-8971692823463717763</guid>
       <pubDate>Mon, 27 Jul 2026 19:14:51 +0000</pubDate>
-      <description>Lifecycle status: 'Retired' → 'Generally Available'
-Retirement date: '2026-07-23' → '2026-09-21'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] sora-2 2025-10-06: Lifecycle status: 'Retired' → 'Preview'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|sora-2|2025-10-06|-8175522728192200853</guid>
-      <pubDate>Mon, 27 Jul 2026 19:14:51 +0000</pubDate>
-      <description>Lifecycle status: 'Retired' → 'Preview'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Lifecycle status: 'Generally Available' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|4419533512962508242</guid>
-      <pubDate>Sat, 25 Jul 2026 07:52:21 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] sora-2 2025-10-06: Lifecycle status: 'Preview' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|sora-2|2025-10-06|-2476178212966569970</guid>
-      <pubDate>Sat, 25 Jul 2026 07:52:21 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1 2025-04-14: Retirement date: '2026-10-14' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1 (2025-04-14) · 2026-10-14 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1|2025-04-14|-5732550377510346541</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-10-14' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-mini 2025-04-14: Retirement date: '2026-10-14' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-mini (2025-04-14) · 2026-10-14 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-mini|2025-04-14|1069819443659704856</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-10-14' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-08-06: Retirement date: '2026-10-01' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-08-06) · 2026-10-01 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-08-06|-9220115052012106778</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-10-01' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-11-20: Retirement date: '2026-10-01' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-11-20) · 2026-10-01 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-11-20|-4202576267268131834</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-10-01' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini 2024-07-18: Retirement date: '2026-10-01' → '2027-04-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini (2024-07-18) · 2026-10-01 → 2027-04-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini|2024-07-18|8971409447694656478</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-10-01' → '2027-04-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1 2024-12-17: Retirement date: '2026-09-16' → '2026-10-21', Replacement model: '' → 'gpt-5.6-sol'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o1 (2024-12-17) · 2026-09-16 → 2026-10-21</title>
       <guid isPermaLink="false">Azure OpenAI|o1|2024-12-17|4407487961985142826</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-09-16' → '2026-10-21'
-Replacement model: '' → 'gpt-5.6-sol'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1-pro 2025-03-19: Retirement date: '2026-09-18' → '2026-10-21', Replacement model: '' → 'gpt-5.6-sol'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o1-pro (2025-03-19) · 2026-09-18 → 2026-10-21</title>
       <guid isPermaLink="false">Azure OpenAI|o1-pro|2025-03-19|621047908496065474</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-09-18' → '2026-10-21'
-Replacement model: '' → 'gpt-5.6-sol'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3 2025-04-16: Retirement date: '2026-10-16' → '2026-10-21', Replacement model: '' → 'gpt-5.6-sol'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o3 (2025-04-16) · 2026-10-16 → 2026-10-21</title>
       <guid isPermaLink="false">Azure OpenAI|o3|2025-04-16|5442581450087404807</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2026-10-16' → '2026-10-21'
-Replacement model: '' → 'gpt-5.6-sol'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-3-large 1: Retirement date: '2027-04-15' → '2028-02-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-3-large (1) · 2027-04-15 → 2028-02-09</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-3-large|1|-160637570905145649</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2027-04-15' → '2028-02-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-3-small 1: Retirement date: '2027-04-15' → '2028-02-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-3-small (1) · 2027-04-15 → 2028-02-09</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-3-small|1|-2370092023873899635</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2027-04-15' → '2028-02-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-ada-002 1: Retirement date: '2027-04-15' → '2028-02-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-ada-002 (1) · 2027-04-15 → 2028-02-09</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-ada-002|1|8080794433310552621</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2027-04-15' → '2028-02-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-ada-002 2: Retirement date: '2027-04-15' → '2028-02-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-ada-002 (2) · 2027-04-15 → 2028-02-09</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-ada-002|2|3310537645777437596</guid>
       <pubDate>Fri, 24 Jul 2026 19:13:58 +0000</pubDate>
-      <description>Retirement date: '2027-04-15' → '2028-02-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2 2026-05-06: Lifecycle status: 'Generally Available' → 'Preview', Retirement date: '2027-05-06' → '2026-08-31'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-2 (2026-05-06) · 2027-05-06 → 2026-08-31</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2|2026-05-06|-2234473019236727024</guid>
       <pubDate>Wed, 22 Jul 2026 18:59:22 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Preview'
-Retirement date: '2027-05-06' → '2026-08-31'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2.1 2026-07-07: Lifecycle status: 'Generally Available' → 'Preview'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1|2026-07-07|6821386340289578191</guid>
-      <pubDate>Wed, 22 Jul 2026 18:59:22 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Preview'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-2.1-mini 2026-07-07: Lifecycle status: 'Generally Available' → 'Preview'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1-mini|2026-07-07|-1926816038457564091</guid>
-      <pubDate>Wed, 22 Jul 2026 18:59:22 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Preview'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.6-luna 2026-07-09</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.6-luna (2026-07-09)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.6-luna|2026-07-09|-2123600895606797641</guid>
       <pubDate>Thu, 09 Jul 2026 19:25:02 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.6-sol 2026-07-09</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.6-sol (2026-07-09)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.6-sol|2026-07-09|-1987201575320783807</guid>
       <pubDate>Thu, 09 Jul 2026 19:25:02 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.6-terra 2026-07-09</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.6-terra (2026-07-09)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.6-terra|2026-07-09|-1853252070446000284</guid>
       <pubDate>Thu, 09 Jul 2026 19:25:02 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-chat-latest 2026-05-05: Retirement date: '2026-11-05' → '2026-08-05'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-chat-latest (2026-05-05) · 2026-11-05 → 2026-08-05</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-05-05|1709029600997824511</guid>
       <pubDate>Wed, 08 Jul 2026 19:10:37 +0000</pubDate>
-      <description>Retirement date: '2026-11-05' → '2026-08-05'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-chat-latest 2026-05-28</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-chat-latest (2026-05-28)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-05-28|291699260987133118</guid>
       <pubDate>Wed, 08 Jul 2026 19:10:37 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-chat-latest 2026-06-24</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-chat-latest (2026-06-24)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-06-24|-6625054184377625607</guid>
       <pubDate>Wed, 08 Jul 2026 19:10:37 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-realtime-2.1 2026-07-07</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-realtime-2.1 (2026-07-07)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1|2026-07-07|4562540014395980487</guid>
       <pubDate>Wed, 08 Jul 2026 19:10:37 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-realtime-2.1-mini 2026-07-07</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-realtime-2.1-mini (2026-07-07)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1-mini|2026-07-07|-5190515603559253726</guid>
       <pubDate>Wed, 08 Jul 2026 19:10:37 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-09-21' → '2026-07-23'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-09-21 → 2026-07-23</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-2218895590504950237</guid>
       <pubDate>Wed, 08 Jul 2026 19:10:37 +0000</pubDate>
-      <description>Retirement date: '2026-09-21' → '2026-07-23'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-10-06: Retirement date: '2026-07-23' → '2026-09-21'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-audio-mini (2025-10-06) · 2026-07-23 → 2026-09-21</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-10-06|3013046993835554281</guid>
       <pubDate>Wed, 08 Jul 2026 08:11:08 +0000</pubDate>
-      <description>Retirement date: '2026-07-23' → '2026-09-21'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2026-07-23' → '2026-09-21'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2026-07-23 → 2026-09-21</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|1681032591998439559</guid>
       <pubDate>Wed, 08 Jul 2026 08:11:08 +0000</pubDate>
-      <description>Retirement date: '2026-07-23' → '2026-09-21'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1 2024-12-17: Retirement date: '2026-07-15' → '2026-09-16'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o1 (2024-12-17) · 2026-07-15 → 2026-09-16</title>
       <guid isPermaLink="false">Azure OpenAI|o1|2024-12-17|-3387505134166543813</guid>
       <pubDate>Wed, 08 Jul 2026 08:11:08 +0000</pubDate>
-      <description>Retirement date: '2026-07-15' → '2026-09-16'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-mini 2025-01-31: Retirement date: '2026-08-02' → '2026-10-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o3-mini (2025-01-31) · 2026-08-02 → 2026-10-01</title>
       <guid isPermaLink="false">Azure OpenAI|o3-mini|2025-01-31|-5784884505686123878</guid>
       <pubDate>Wed, 08 Jul 2026 08:11:08 +0000</pubDate>
-      <description>Retirement date: '2026-08-02' → '2026-10-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-08-07: Lifecycle status: 'Preview' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-08-07|6122036028771336542</guid>
-      <pubDate>Wed, 01 Jul 2026 18:36:59 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-10-03: Lifecycle status: 'Deprecated' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-10-03|-6656412374030378309</guid>
-      <pubDate>Wed, 01 Jul 2026 18:36:59 +0000</pubDate>
-      <description>Lifecycle status: 'Deprecated' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.1-chat 2025-11-13: Lifecycle status: 'Preview' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-5.1-chat|2025-11-13|-4234816281240107693</guid>
-      <pubDate>Wed, 01 Jul 2026 18:36:59 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2025-12-11: Lifecycle status: 'Deprecated' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2025-12-11|-5178647522630000911</guid>
-      <pubDate>Wed, 01 Jul 2026 18:36:59 +0000</pubDate>
-      <description>Lifecycle status: 'Deprecated' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2026-02-10: Lifecycle status: 'Preview' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2026-02-10|-8776223346598805695</guid>
-      <pubDate>Wed, 01 Jul 2026 18:36:59 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.3-chat 2026-03-03: Lifecycle status: 'Preview' → 'Retired'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-5.3-chat|2026-03-03|-4780288937854589075</guid>
-      <pubDate>Wed, 01 Jul 2026 18:36:59 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Retired'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-11-20: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-11-20|4453647119730307247</guid>
-      <pubDate>Wed, 01 Jul 2026 07:26:42 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini 2024-07-18: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini|2024-07-18|2110652042653061657</guid>
-      <pubDate>Wed, 01 Jul 2026 07:26:42 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] codex-mini 2025-05-16: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|codex-mini|2025-05-16|-4241520403169566464</guid>
-      <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1 2025-04-14: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1|2025-04-14|8195963765735962812</guid>
-      <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-mini 2025-04-14: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1-mini|2025-04-14|-4416403290813637209</guid>
-      <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|892630825013413530</guid>
-      <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-4o 2024-08-06-ev3</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-4o (2024-08-06-ev3)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-08-06-ev3|-6270307873578103275</guid>
       <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-10-03: Lifecycle status: 'Preview' → 'Deprecated', Retirement date: '2026-06-29' → '2026-05-13'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-10-03) · 2026-06-29 → 2026-05-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-10-03|-4171422757585728508</guid>
       <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Deprecated'
-Retirement date: '2026-06-29' → '2026-05-13'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2025-12-11: Lifecycle status: 'Preview' → 'Deprecated', Retirement date: '2026-06-29' → '2026-05-13'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-chat (2025-12-11) · 2026-06-29 → 2026-05-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2025-12-11|5502697113379487810</guid>
       <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Deprecated'
-Retirement date: '2026-06-29' → '2026-05-13'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o4-mini 2025-04-16: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o4-mini|2025-04-16|-7518027982254984281</guid>
-      <pubDate>Tue, 23 Jun 2026 07:10:57 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-03-20: Retirement date: '2026-06-01' → '2026-10-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-tts (2025-03-20) · 2026-06-01 → 2026-10-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-03-20|-4162808753073951746</guid>
       <pubDate>Wed, 03 Jun 2026 07:37:37 +0000</pubDate>
-      <description>Retirement date: '2026-06-01' → '2026-10-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-1 2025-04-15: Retirement date: '2026-05-15' → '2026-10-23'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-1 (2025-04-15) · 2026-05-15 → 2026-10-23</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1|2025-04-15|-8879297681114974646</guid>
       <pubDate>Wed, 03 Jun 2026 07:37:37 +0000</pubDate>
-      <description>Retirement date: '2026-05-15' → '2026-10-23'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] sora-2 2025-10-06: Retirement date: '2026-06-23' → '2026-07-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · sora-2 (2025-10-06) · 2026-06-23 → 2026-07-15</title>
       <guid isPermaLink="false">Azure OpenAI|sora-2|2025-10-06|3419512480044504474</guid>
       <pubDate>Wed, 03 Jun 2026 07:37:37 +0000</pubDate>
-      <description>Retirement date: '2026-06-23' → '2026-07-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-08-07: Retirement date: '2026-06-22' → '2026-06-29'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-08-07) · 2026-06-22 → 2026-06-29</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-08-07|-320158822178185428</guid>
       <pubDate>Wed, 27 May 2026 07:22:33 +0000</pubDate>
-      <description>Retirement date: '2026-06-22' → '2026-06-29'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-10-03: Retirement date: '2026-06-22' → '2026-06-29'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-10-03) · 2026-06-22 → 2026-06-29</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-10-03|-8900678837194897477</guid>
       <pubDate>Wed, 27 May 2026 07:22:33 +0000</pubDate>
-      <description>Retirement date: '2026-06-22' → '2026-06-29'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.1-chat 2025-11-13: Retirement date: '2026-06-22' → '2026-06-29'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.1-chat (2025-11-13) · 2026-06-22 → 2026-06-29</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.1-chat|2025-11-13|144194558244645352</guid>
       <pubDate>Wed, 27 May 2026 07:22:33 +0000</pubDate>
-      <description>Retirement date: '2026-06-22' → '2026-06-29'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2025-12-11: Retirement date: '2026-06-22' → '2026-06-29'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-chat (2025-12-11) · 2026-06-22 → 2026-06-29</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2025-12-11|3337194288565305746</guid>
       <pubDate>Wed, 27 May 2026 07:22:33 +0000</pubDate>
-      <description>Retirement date: '2026-06-22' → '2026-06-29'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2026-02-10: Retirement date: '2026-06-22' → '2026-06-29'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-chat (2026-02-10) · 2026-06-22 → 2026-06-29</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2026-02-10|2605469230759953299</guid>
       <pubDate>Wed, 27 May 2026 07:22:33 +0000</pubDate>
-      <description>Retirement date: '2026-06-22' → '2026-06-29'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.3-chat 2026-03-03: Retirement date: '2026-06-22' → '2026-06-29'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.3-chat (2026-03-03) · 2026-06-22 → 2026-06-29</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.3-chat|2026-03-03|3289151549705935405</guid>
       <pubDate>Wed, 27 May 2026 07:22:33 +0000</pubDate>
-      <description>Retirement date: '2026-06-22' → '2026-06-29'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-03-20: Retirement date: '2026-06-01' → '2026-10-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-transcribe (2025-03-20) · 2026-06-01 → 2026-10-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-03-20|7255127691208274772</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-01' → '2026-10-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe 2025-03-20: Retirement date: '2026-06-01' → '2026-10-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-transcribe (2025-03-20) · 2026-06-01 → 2026-10-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe|2025-03-20|953088029697585279</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-01' → '2026-10-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-08-07: Retirement date: '2026-06-09' → '2026-06-22', Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-08-07) · 2026-06-09 → 2026-06-22</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-08-07|-189883576495711511</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-09' → '2026-06-22'
-Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-10-03: Retirement date: '2026-06-09' → '2026-06-22', Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-10-03) · 2026-06-09 → 2026-06-22</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-10-03|-8482998993519428313</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-09' → '2026-06-22'
-Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.1-chat 2025-11-13: Retirement date: '2026-06-09' → '2026-06-22', Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.1-chat (2025-11-13) · 2026-06-09 → 2026-06-22</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.1-chat|2025-11-13|-7407225890788338543</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-09' → '2026-06-22'
-Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2025-12-11: Retirement date: '2026-06-09' → '2026-06-22', Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-chat (2025-12-11) · 2026-06-09 → 2026-06-22</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2025-12-11|-6750161437181382998</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-09' → '2026-06-22'
-Replacement model: 'gpt-5.3-chat' → 'gpt-chat-latest'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2026-02-10: Retirement date: '2026-06-09' → '2026-06-22', Replacement model: '' → 'gpt-chat-latest'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-chat (2026-02-10) · 2026-06-09 → 2026-06-22</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2026-02-10|-6569200447437279477</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-09' → '2026-06-22'
-Replacement model: '' → 'gpt-chat-latest'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.3-chat 2026-03-03: Retirement date: '2026-06-09' → '2026-06-22', Replacement model: '' → 'gpt-chat-latest'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.3-chat (2026-03-03) · 2026-06-09 → 2026-06-22</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.3-chat|2026-03-03|-6548064896481735849</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-09' → '2026-06-22'
-Replacement model: '' → 'gpt-chat-latest'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-chat-latest 2026-05-05</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-chat-latest (2026-05-05)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-chat-latest|2026-05-05|3687289159756658749</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-realtime-2 2026-05-06</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-realtime-2 (2026-05-06)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2|2026-05-06|1713294468700160870</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] o1-pro 2025-03-19</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · o1-pro (2025-03-19)</title>
       <guid isPermaLink="false">Azure OpenAI|o1-pro|2025-03-19|5197253319238294708</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] sora-2 2025-10-06: Retirement date: '2026-06-03' → '2026-06-23', Replacement model: '' → 'sora-2 (2025-12-08)'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · sora-2 (2025-10-06) · 2026-06-03 → 2026-06-23</title>
       <guid isPermaLink="false">Azure OpenAI|sora-2|2025-10-06|-4855571166364221621</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>Retirement date: '2026-06-03' → '2026-06-23'
-Replacement model: '' → 'sora-2 (2025-12-08)'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] sora-2 2025-12-08</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · sora-2 (2025-12-08)</title>
       <guid isPermaLink="false">Azure OpenAI|sora-2|2025-12-08|5531525380120192224</guid>
       <pubDate>Thu, 21 May 2026 07:13:36 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-11-20: Replacement model: 'gpt-4.1' → 'gpt-5.1'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-11-20|-84804490302091795</guid>
-      <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Replacement model: 'gpt-4.1' → 'gpt-5.1'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe-diarize 2025-10-15: Retirement date: '2027-04-16' → '2026-10-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-transcribe-diarize (2025-10-15) · 2027-04-16 → 2026-10-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe-diarize|2025-10-15|6188482027483398526</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2027-04-16' → '2026-10-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-08-07: Retirement date: '2026-05-13' → '2026-06-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-08-07) · 2026-05-13 → 2026-06-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-08-07|4814571033443640276</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-05-13' → '2026-06-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-10-03: Retirement date: '2026-05-13' → '2026-06-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-10-03) · 2026-05-13 → 2026-06-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-10-03|2947633614995205635</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-05-13' → '2026-06-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.1-chat 2025-11-13: Retirement date: '2026-05-13' → '2026-06-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.1-chat (2025-11-13) · 2026-05-13 → 2026-06-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.1-chat|2025-11-13|3510294838199793510</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-05-13' → '2026-06-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2025-12-11: Retirement date: '2026-05-13' → '2026-06-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-chat (2025-12-11) · 2026-05-13 → 2026-06-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2025-12-11|-2376828779975971991</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-05-13' → '2026-06-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.3-chat 2026-03-03: Retirement date: '2026-06-03' → '2026-06-09'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.3-chat (2026-03-03) · 2026-06-03 → 2026-06-09</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.3-chat|2026-03-03|6299406625240350251</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-06-03' → '2026-06-09'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-audio-mini 2025-10-06: Retirement date: '2027-04-07' → '2026-07-23'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-audio-mini (2025-10-06) · 2027-04-07 → 2026-07-23</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-10-06|3120984978778746791</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2027-04-07' → '2026-07-23'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-10-06: Retirement date: '2027-04-07' → '2026-07-23'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-10-06) · 2027-04-07 → 2026-07-23</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-2869855660839232188</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2027-04-07' → '2026-07-23'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] tts 001: Retirement date: '2026-06-18' → '2026-12-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · tts (001) · 2026-06-18 → 2026-12-15</title>
       <guid isPermaLink="false">Azure OpenAI|tts|001|6939570198830602151</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-06-18' → '2026-12-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] tts-hd 001: Retirement date: '2026-06-18' → '2026-12-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · tts-hd (001) · 2026-06-18 → 2026-12-15</title>
       <guid isPermaLink="false">Azure OpenAI|tts-hd|001|914153968459131113</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-06-18' → '2026-12-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] whisper 001: Retirement date: '2026-06-18' → '2026-12-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · whisper (001) · 2026-06-18 → 2026-12-15</title>
       <guid isPermaLink="false">Azure OpenAI|whisper|001|-4843832638711455074</guid>
       <pubDate>Fri, 01 May 2026 06:52:20 +0000</pubDate>
-      <description>Retirement date: '2026-06-18' → '2026-12-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1 2025-04-14: Retirement date: '2027-10-14' → '2026-10-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1 (2025-04-14) · 2027-10-14 → 2026-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1|2025-04-14|5684066562863392375</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-10-14' → '2026-10-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-mini 2025-04-14: Retirement date: '2027-10-14' → '2026-10-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-mini (2025-04-14) · 2027-10-14 → 2026-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-mini|2025-04-14|8748181638283371348</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-10-14' → '2026-10-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Retirement date: '2027-10-14' → '2026-10-14'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-nano (2025-04-14) · 2027-10-14 → 2026-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|-3464453283970434989</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-10-14' → '2026-10-14'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-05-13: Retirement date: '2027-03-31' → '2026-10-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-05-13) · 2027-03-31 → 2026-10-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-05-13|-354162681896105370</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-03-31' → '2026-10-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-08-06: Retirement date: '2027-10-01' → '2026-10-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-08-06) · 2027-10-01 → 2026-10-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-08-06|299877100059959275</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-10-01' → '2026-10-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini 2024-07-18: Retirement date: '2027-10-01' → '2026-10-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini (2024-07-18) · 2027-10-01 → 2026-10-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini|2024-07-18|5236775899533600718</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-10-01' → '2026-10-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.5 2026-04-24: Retirement date: '2027-04-24' → '2027-04-23'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.5 (2026-04-24) · 2027-04-24 → 2027-04-23</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.5|2026-04-24|-35107771406114981</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-04-24' → '2027-04-23'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-image-2 2026-04-21</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-image-2 (2026-04-21)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-2|2026-04-21|1369764051621390142</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o4-mini 2025-04-16: Retirement date: '2027-10-16' → '2026-10-16'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o4-mini (2025-04-16) · 2027-10-16 → 2026-10-16</title>
       <guid isPermaLink="false">Azure OpenAI|o4-mini|2025-04-16|7372920549542416385</guid>
       <pubDate>Tue, 28 Apr 2026 06:51:46 +0000</pubDate>
-      <description>Retirement date: '2027-10-16' → '2026-10-16'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.5 2026-04-24</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.5 (2026-04-24)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.5|2026-04-24|-5753390017484281807</guid>
       <pubDate>Mon, 27 Apr 2026 18:25:10 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1 2025-04-14: Retirement date: '2026-10-14' → '2027-10-14', Replacement model: 'gpt-5' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1 (2025-04-14) · 2026-10-14 → 2027-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1|2025-04-14|6786834089935885535</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '2026-10-14' → '2027-10-14'
-Replacement model: 'gpt-5' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-mini 2025-04-14: Retirement date: '2026-10-14' → '2027-10-14', Replacement model: 'gpt-5-mini' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-mini (2025-04-14) · 2026-10-14 → 2027-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-mini|2025-04-14|-7328371347236309400</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '2026-10-14' → '2027-10-14'
-Replacement model: 'gpt-5-mini' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4.1-nano 2025-04-14: Retirement date: '2026-10-14' → '2027-10-14', Replacement model: 'gpt-5-nano' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4.1-nano (2025-04-14) · 2026-10-14 → 2027-10-14</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4.1-nano|2025-04-14|7388498677882077287</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '2026-10-14' → '2027-10-14'
-Replacement model: 'gpt-5-nano' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-05-13: Lifecycle status: 'Generally Available' → 'Deprecated', Retirement date: 'Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 .' → '2027-03-31'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-05-13) · Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 . → 2027-03-31</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-05-13|4104090534736951349</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'
-Retirement date: 'Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 .' → '2027-03-31'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-08-06: Lifecycle status: 'Generally Available' → 'Deprecated', Retirement date: 'Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 .' → '2027-10-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o (2024-08-06) · Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 . → 2027-10-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-08-06|-3308451452018219896</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'
-Retirement date: 'Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 .' → '2027-10-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o 2024-11-20: Replacement model: 'gpt-5.1' → 'gpt-4.1'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|gpt-4o|2024-11-20|3005495669138619476</guid>
-      <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Replacement model: 'gpt-5.1' → 'gpt-4.1'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini 2024-07-18: Retirement date: 'Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 .' → '2027-10-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini (2024-07-18) · Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 . → 2027-10-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini|2024-07-18|-5131127623451883577</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'Standard deployment type retires on 2026-03-31 , with auto-upgrades scheduled to start on 2026-03-09 . For other deployment types, including ALL Provisioned, Global Standard, and Data Zone Standard, the retirement date has been moved to 2026-10-01 .' → '2027-10-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-03-20: Lifecycle status: 'Preview' → 'Generally Available', Retirement date: 'No earlier than February 28, 2026' → '2026-06-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-transcribe (2025-03-20) · No earlier than February 28, 2026 → 2026-06-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-03-20|1026337796330856949</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Generally Available'
-Retirement date: 'No earlier than February 28, 2026' → '2026-06-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-transcribe 2025-12-15: Retirement date: 'No earlier than December 15, 2026' → '2026-12-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-transcribe (2025-12-15) · No earlier than December 15, 2026 → 2026-12-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-transcribe|2025-12-15|-668972209820616475</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than December 15, 2026' → '2026-12-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-03-20: Retirement date: 'No earlier than February 28, 2026' → '2026-06-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-tts (2025-03-20) · No earlier than February 28, 2026 → 2026-06-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-03-20|-3590656190688025633</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than February 28, 2026' → '2026-06-01'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-mini-tts 2025-12-15: Retirement date: 'No earlier than December 15, 2026' → '2026-12-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-mini-tts (2025-12-15) · No earlier than December 15, 2026 → 2026-12-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-mini-tts|2025-12-15|9112499540409667132</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than December 15, 2026' → '2026-12-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-4o-transcribe 2025-03-20: Lifecycle status: 'Preview' → 'Generally Available', Retirement date: 'No earlier than February 28, 2026' → '2026-06-01'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-4o-transcribe (2025-03-20) · No earlier than February 28, 2026 → 2026-06-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-4o-transcribe|2025-03-20|104808359619076839</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Generally Available'
-Retirement date: 'No earlier than February 28, 2026' → '2026-06-01'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5 2025-08-07</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5 (2025-08-07)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5|2025-08-07|159442735103854311</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-08-07: Retirement date: '2026-03-01' → '2026-05-13', Replacement model: 'gpt-5.2-chat' → 'gpt-5.3-chat'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-08-07) · 2026-03-01 → 2026-05-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-08-07|6677693601497293100</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '2026-03-01' → '2026-05-13'
-Replacement model: 'gpt-5.2-chat' → 'gpt-5.3-chat'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5-chat 2025-10-03: Retirement date: '2026-03-01' → '2026-05-13', Replacement model: 'gpt-5.2-chat' → 'gpt-5.3-chat'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5-chat (2025-10-03) · 2026-03-01 → 2026-05-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5-chat|2025-10-03|7551783145224059227</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '2026-03-01' → '2026-05-13'
-Replacement model: 'gpt-5.2-chat' → 'gpt-5.3-chat'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.1-chat 2025-11-13: Retirement date: 'No earlier than 2026-03-31' → '2026-05-13', Replacement model: '' → 'gpt-5.3-chat'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.1-chat (2025-11-13) · No earlier than 2026-03-31 → 2026-05-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.1-chat|2025-11-13|-770421544612710511</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than 2026-03-31' → '2026-05-13'
-Replacement model: '' → 'gpt-5.3-chat'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.1-codex-max 2025-12-04</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.1-codex-max (2025-12-04)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.1-codex-max|2025-12-04|8012102354264372198</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2 2025-12-11: Retirement date: 'No earlier than 2027-05-12' → '2026-12-12'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2 (2025-12-11) · No earlier than 2027-05-12 → 2026-12-12</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2|2025-12-11|2226700496421645805</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than 2027-05-12' → '2026-12-12'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-5.2-chat 2025-12-11: Retirement date: 'No earlier than 2026-04-01' → '2026-05-13', Replacement model: '' → 'gpt-5.3-chat'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-5.2-chat (2025-12-11) · No earlier than 2026-04-01 → 2026-05-13</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2025-12-11|9036633602290140158</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than 2026-04-01' → '2026-05-13'
-Replacement model: '' → 'gpt-5.3-chat'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.2-chat 2026-02-10</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.2-chat (2026-02-10)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-chat|2026-02-10|-5792148069805586709</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.2-codex 2026-01-14</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.2-codex (2026-01-14)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.2-codex|2026-01-14|2340848719750217134</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.3-chat 2026-03-03</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.3-chat (2026-03-03)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.3-chat|2026-03-03|-8602805916636731852</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.3-codex 2026-02-24</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.3-codex (2026-02-24)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.3-codex|2026-02-24|-2899881452206130357</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.4 2026-03-05</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.4 (2026-03-05)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4|2026-03-05|7270231951824198427</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.4-mini 2026-03-17</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.4-mini (2026-03-17)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4-mini|2026-03-17|5952054997736642577</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.4-nano 2026-03-17</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.4-nano (2026-03-17)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4-nano|2026-03-17|4194108343003766997</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-5.4-pro 2026-03-05</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-5.4-pro (2026-03-05)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-5.4-pro|2026-03-05|8801935013470995145</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-audio-1.5 2026-02-23</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-audio-1.5 (2026-02-23)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio-1.5|2026-02-23|-5401641317621116349</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-audio-mini 2025-12-15</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-audio-mini (2025-12-15)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-audio-mini|2025-12-15|1218286581617058162</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-1 2025-04-15: Retirement date: 'No earlier than 2026-03-31' → '2026-05-15', Replacement model: 'gpt-image-1-mini' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-1 (2025-04-15) · No earlier than 2026-03-31 → 2026-05-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1|2025-04-15|3235724123958561926</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than 2026-03-31' → '2026-05-15'
-Replacement model: 'gpt-image-1-mini' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-image-1.5 2025-12-16: Lifecycle status: 'Preview' → 'Generally Available', Retirement date: 'No earlier than 2026-12-16' → '2026-12-16'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-image-1.5 (2025-12-16) · No earlier than 2026-12-16 → 2026-12-16</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1.5|2025-12-16|3638918287750458669</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Preview' → 'Generally Available'
-Retirement date: 'No earlier than 2026-12-16' → '2026-12-16'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-realtime-1.5 2026-02-23</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-realtime-1.5 (2026-02-23)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-1.5|2026-02-23|-8827142679331435091</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] gpt-realtime-mini 2025-10-06</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · gpt-realtime-mini (2025-10-06)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-10-06|-9159181635871618749</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] gpt-realtime-mini 2025-12-15: Retirement date: 'No earlier than December 15, 2026' → '2026-12-15'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · gpt-realtime-mini (2025-12-15) · No earlier than December 15, 2026 → 2026-12-15</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-realtime-mini|2025-12-15|-6185457719654033871</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No earlier than December 15, 2026' → '2026-12-15'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o1 2024-12-17: Lifecycle status: 'Generally Available' → 'Deprecated', Replacement model: 'o3' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o1|2024-12-17|-7707164789209026003</guid>
-      <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'
-Replacement model: 'o3' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o3-mini 2025-01-31: Lifecycle status: 'Generally Available' → 'Deprecated'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
-      <guid isPermaLink="false">Azure OpenAI|o3-mini|2025-01-31|4385955189845901539</guid>
-      <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Deprecated'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] o4-mini 2025-04-16: Retirement date: '2026-10-16' → '2027-10-16'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · o4-mini (2025-04-16) · 2026-10-16 → 2027-10-16</title>
       <guid isPermaLink="false">Azure OpenAI|o4-mini|2025-04-16|-1501204356970762517</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '2026-10-16' → '2027-10-16'</description>
-    </item><item>
-      <title>New model listed in Current models: [Azure OpenAI] sora-2 2025-10-06</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Added · sora-2 (2025-10-06)</title>
       <guid isPermaLink="false">Azure OpenAI|sora-2|2025-10-06|4911335327007843729</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>New row detected in Current models table.</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-3-large 1: Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15', Replacement model: 'n/a' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-3-large (1) · No retirement scheduled. Will not retire before April 15, 2027 → 2027-04-15</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-3-large|1|-3906351970861382320</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15'
-Replacement model: 'n/a' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-3-small 1: Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15', Replacement model: 'n/a' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-3-small (1) · No retirement scheduled. Will not retire before April 15, 2027 → 2027-04-15</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-3-small|1|-6950653076839524712</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15'
-Replacement model: 'n/a' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-ada-002 1: Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15', Replacement model: 'n/a' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-ada-002 (1) · No retirement scheduled. Will not retire before April 15, 2027 → 2027-04-15</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-ada-002|1|3210838979818811875</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15'
-Replacement model: 'n/a' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] text-embedding-ada-002 2: Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15', Replacement model: 'n/a' → ''</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · text-embedding-ada-002 (2) · No retirement scheduled. Will not retire before April 15, 2027 → 2027-04-15</title>
       <guid isPermaLink="false">Azure OpenAI|text-embedding-ada-002|2|6888073390520217625</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: 'No retirement scheduled. Will not retire before April 15, 2027' → '2027-04-15'
-Replacement model: 'n/a' → ''</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] tts 001: Lifecycle status: 'Generally Available' → 'Preview', Retirement date: '' → '2026-06-18'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · tts (001) · unspecified → 2026-06-18</title>
       <guid isPermaLink="false">Azure OpenAI|tts|001|5588945639762493753</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Lifecycle status: 'Generally Available' → 'Preview'
-Retirement date: '' → '2026-06-18'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] tts-hd 001: Retirement date: '' → '2026-06-18'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · tts-hd (001) · unspecified → 2026-06-18</title>
       <guid isPermaLink="false">Azure OpenAI|tts-hd|001|3629416437437791475</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '' → '2026-06-18'</description>
-    </item><item>
-      <title>Updated fields for [Azure OpenAI] whisper 001: Retirement date: '' → '2026-06-18'</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai</link>
+    </item>
+    <item>
+      <title>Retirement date · whisper (001) · unspecified → 2026-06-18</title>
       <guid isPermaLink="false">Azure OpenAI|whisper|001|5482922342016353710</guid>
       <pubDate>Mon, 27 Apr 2026 07:42:54 +0000</pubDate>
-      <description>Retirement date: '' → '2026-06-18'</description>
     </item>
   </channel>
 </rss>
