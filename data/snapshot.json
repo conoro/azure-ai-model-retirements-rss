@@ -431,14 +431,6 @@
     "Replacement model": "",
     "Type": "Azure OpenAI"
   },
-  "Azure OpenAI||gpt-live-1||2026-09-10": {
-    "Model": "gpt-live-1",
-    "Version": "2026-09-10",
-    "Lifecycle status": "Generally Available",
-    "Retirement date": "2027-09-10",
-    "Replacement model": "gpt-live-1.1",
-    "Type": "Azure OpenAI"
-  },
   "Azure OpenAI||gpt-live-transcribe||2026-07-28": {
     "Model": "gpt-live-transcribe",
     "Version": "2026-07-28",
