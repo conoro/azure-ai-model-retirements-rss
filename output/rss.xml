@@ -5,7 +5,22 @@
     <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule</link>
     <description>Model additions, removals and retirement date changes.</description>
     <language>en-us</language>
-    <pubDate>Thu, 17 Dec 2026 12:08:38 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 21:39:00 +0000</pubDate>
+    <item>
+      <title>Removed · gpt-realtime-1.5 (2026-02-23)</title>
+      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-1.5|2026-02-23|sha256:4c12d2689d804ef5cc6b94da45394f42a56dcc6322e69342e80c7ea7e24e6e90</guid>
+      <pubDate>Thu, 17 Dec 2026 21:39:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Removed · gpt-realtime-2.1 (2026-07-07)</title>
+      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1|2026-07-07|sha256:eedc83b6a41178d39ac47d4c39d2ade9f101658dd452dd84046266e638a3d36c</guid>
+      <pubDate>Thu, 17 Dec 2026 21:39:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Removed · gpt-realtime-2.1-mini (2026-07-07)</title>
+      <guid isPermaLink="false">Azure OpenAI|gpt-realtime-2.1-mini|2026-07-07|sha256:426390a3dda2628c4522d9529af68cb62d662add60016621dd4a49dfc3b0cd71</guid>
+      <pubDate>Thu, 17 Dec 2026 21:39:00 +0000</pubDate>
+    </item>
     <item>
       <title>Removed · gpt-live-1 (2026-09-10)</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-live-1|2026-09-10|sha256:21eac02ed54144a6a2a74caf6189aa6bacade85364e4a1bafc4425df26fa9c13</guid>
