@@ -395,7 +395,7 @@
     "Model": "gpt-image-1-mini",
     "Version": "2025-10-06",
     "Lifecycle status": "Generally Available",
-    "Retirement date": "2027-04-07",
+    "Retirement date": "2027-03-01",
     "Replacement model": "",
     "Type": "Azure OpenAI"
   },
@@ -403,7 +403,7 @@
     "Model": "gpt-image-1.5",
     "Version": "2025-12-16",
     "Lifecycle status": "Generally Available",
-    "Retirement date": "2027-06-16",
+    "Retirement date": "2027-03-01",
     "Replacement model": "",
     "Type": "Azure OpenAI"
   },
@@ -411,7 +411,7 @@
     "Model": "gpt-image-2",
     "Version": "2026-04-21",
     "Lifecycle status": "Generally Available",
-    "Retirement date": "2027-10-21",
+    "Retirement date": "2027-03-01",
     "Replacement model": "",
     "Type": "Azure OpenAI"
   },
