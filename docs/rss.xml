@@ -5,7 +5,17 @@
     <link>https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule</link>
     <description>Model additions, removals and retirement date changes.</description>
     <language>en-us</language>
-    <pubDate>Fri, 18 Dec 2026 21:27:38 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 11:16:37 +0000</pubDate>
+    <item>
+      <title>Added · gpt-image-2.6-flare (2026-11-04)</title>
+      <guid isPermaLink="false">Azure OpenAI|gpt-image-2.6-flare|2026-11-04|sha256:4b7ed94578f1ebda870a47b1b0ba4b5bd55db6f6d2310fc62ccbac852d5d8e16</guid>
+      <pubDate>Sat, 19 Dec 2026 11:16:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Added · gpt-image-2.6-sunburst (2026-11-04)</title>
+      <guid isPermaLink="false">Azure OpenAI|gpt-image-2.6-sunburst|2026-11-04|sha256:47ee4aa93642ea5f34827c8569586170fa8e7d35ce49afefda5488222cc4dac0</guid>
+      <pubDate>Sat, 19 Dec 2026 11:16:37 +0000</pubDate>
+    </item>
     <item>
       <title>Retirement date · gpt-image-1-mini (2025-10-06) · 2027-04-07 → 2027-03-01</title>
       <guid isPermaLink="false">Azure OpenAI|gpt-image-1-mini|2025-10-06|sha256:bcf0d9a4ea9e40913e3aa6d851960dcfaf776dd28bda3ea6afa7a8bdb85b45df</guid>
