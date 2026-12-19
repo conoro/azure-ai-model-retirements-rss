@@ -20,7 +20,7 @@
     "Version": "2025-04-14",
     "Lifecycle status": "Deprecated",
     "Retirement date": "2027-04-14 3",
-    "Replacement model": "",
+    "Replacement model": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4.1-nano||2025-04-14": {
@@ -44,7 +44,7 @@
     "Version": "2024-08-06",
     "Lifecycle status": "Deprecated",
     "Retirement date": "2027-04-14 3",
-    "Replacement model": "gpt-5.1",
+    "Replacement model": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o||2024-11-20": {
@@ -52,7 +52,7 @@
     "Version": "2024-11-20",
     "Lifecycle status": "Legacy",
     "Retirement date": "2027-04-14 3",
-    "Replacement model": "gpt-5.1",
+    "Replacement model": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-mini||2024-07-18": {
@@ -60,7 +60,7 @@
     "Version": "2024-07-18",
     "Lifecycle status": "Deprecated",
     "Retirement date": "2027-04-14 3",
-    "Replacement model": "",
+    "Replacement model": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-mini-transcribe||2025-03-20": {
@@ -396,7 +396,7 @@
     "Version": "2025-10-06",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-03-01",
-    "Replacement model": "",
+    "Replacement model": "gpt-image-2.6-flare",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-image-1.5||2025-12-16": {
@@ -404,7 +404,7 @@
     "Version": "2025-12-16",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-03-01",
-    "Replacement model": "",
+    "Replacement model": "gpt-image-2.6-flare",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-image-2||2026-04-21": {
@@ -412,7 +412,7 @@
     "Version": "2026-04-21",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-03-01",
-    "Replacement model": "",
+    "Replacement model": "gpt-image-2.6-flare or gpt-image-2.6-sunburst",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-image-2.5-flare||2026-09-09": {
@@ -428,6 +428,22 @@
     "Version": "2026-09-09",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-09-09",
+    "Replacement model": "",
+    "Type": "Azure OpenAI"
+  },
+  "Azure OpenAI||gpt-image-2.6-flare||2026-11-04": {
+    "Model": "gpt-image-2.6-flare",
+    "Version": "2026-11-04",
+    "Lifecycle status": "Generally Available",
+    "Retirement date": "2027-11-04",
+    "Replacement model": "",
+    "Type": "Azure OpenAI"
+  },
+  "Azure OpenAI||gpt-image-2.6-sunburst||2026-11-04": {
+    "Model": "gpt-image-2.6-sunburst",
+    "Version": "2026-11-04",
+    "Lifecycle status": "Generally Available",
+    "Retirement date": "2027-11-04",
     "Replacement model": "",
     "Type": "Azure OpenAI"
   },
