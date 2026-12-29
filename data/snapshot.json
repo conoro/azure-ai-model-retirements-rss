@@ -100,7 +100,7 @@
     "Version": "2025-03-20",
     "Lifecycle status": "Generally Available",
     "Retirement date": "2027-02-26",
-    "Replacement model": "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+    "Replacement model": "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
     "Type": "Azure OpenAI"
   },
   "Azure OpenAI||gpt-4o-transcribe-diarize||2025-10-15": {
